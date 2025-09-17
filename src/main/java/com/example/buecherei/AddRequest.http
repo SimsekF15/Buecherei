@@ -4,8 +4,7 @@ Content-Type: application/json
 {
   "titel": "Harryy Potter",
   "autor": "J.K",
-  "isbn": "blalbal",
-  "status": "verliehen"
+  "isbn": "blalbal"
 }
 
 ###
@@ -16,8 +15,7 @@ Content-Type: application/json
 {
   "titel": "aaaaaa",
   "autor": "bbbbbbb",
-  "isbn": "ccccccccc",
-  "status": "Vorhanden"
+  "isbn": "ccccccccc"
 }
 
 ###
@@ -26,5 +24,21 @@ DELETE http://localhost:8080/books/ccccccccc
 
 ###
 // such Funktion
-GET http://localhost:8080/books?search=ccccccccc
+GET http://localhost:8080/books?search=
+
+###
+// RegEx-Suche (Titel ODER Autor)
+GET http://localhost:8080/books/search/regex?pattern=har
+
+###
+//Ein Exemplar hinzufügen
+POST http://localhost:8080/books/ccccccccc/copies
+
+###
+//Ein Exemplar entfernen
+DELETE http://localhost:8080/books/ccccccccc/copies
+
+###
+// Bestand abfragen
+GET http://localhost:8080/books/blalbal/copies
 
