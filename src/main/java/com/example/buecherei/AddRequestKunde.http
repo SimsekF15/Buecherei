@@ -1,0 +1,76 @@
+
+POST http://localhost:8080/kunden
+Content-Type: application/json
+
+{
+  "name": "Tobisch",
+  "kundennummer": "231316",
+
+
+}
+
+###
+POST http://localhost:8080/kunden
+Content-Type: application/json
+
+{
+  "name": "Emrosch",
+  "kundennummer": "23132216"
+
+}
+
+###
+
+POST http://localhost:8080/kunden
+Content-Type: application/json
+
+{
+  "name": "Matosch",
+  "kundennummer": "6456546"
+
+}
+
+###
+
+POST http://localhost:8080/kunden
+Content-Type: application/json
+
+{
+  "name": "Timusch",
+  "kundennummer": "23131655"
+
+}
+
+###
+
+POST http://localhost:8080/kunden
+Content-Type: application/json
+
+{
+  "name": "Senosch",
+  "kundennummer": "88998"
+
+}
+
+###
+
+
+POST http://localhost:8080/kunden
+Content-Type: application/json
+
+{
+  "name": "Fatih",
+  "kundennummer": "231332116"
+
+}
+
+###
+
+
+GET http://localhost:8080/kunden
+
+###
+
+GET http://localhost:8080/kunden/231332116
+
+###
