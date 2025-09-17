@@ -1,6 +1,10 @@
 package com.example.buecherei;
+
 import org.springframework.web.bind.annotation.*;
+
 import java.util.ArrayList;
+
+import java.util.List;
 
 @RestController
 public class Bucherei {
@@ -29,17 +33,6 @@ public class Bucherei {
             }
             return result;
         }
-    }
-
-    @GetMapping("/books/{isbn}")
-    public Buch getBooksByIsbn(@PathVariable String isbn) {
-        for (Buch book : books) {
-            if (book.getIsbn().equals(isbn)) {
-                return book;
-            }
-        }
-
-        return null;
     }
 
 

@@ -20,19 +20,11 @@ Content-Type: application/json
   "status": "Vorhanden"
 }
 
-
-###
-// alle Bücher anzeigen
-GET http://localhost:8080/books
-
-###
-// bestimmtes buch suchen
-GET http://localhost:8080/books/ccccccccc
-
 ###
 // Buch zu löschen
-DELETE http://localhost:8080/books/blalbal
+DELETE http://localhost:8080/books/ccccccccc
 
 ###
 // such Funktion
 GET http://localhost:8080/books?search=ccccccccc
+
