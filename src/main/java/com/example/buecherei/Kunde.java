@@ -1,9 +1,14 @@
 package com.example.buecherei;
 
+import java.util.ArrayList;
+
 public class Kunde {
 
     String name;
     String kundennummer;
+
+    // einfache Liste der geliehenen Dinge: "book:ISBN", "dvd:CODE", "mag:CODE"
+    ArrayList<String> geliehen = new ArrayList<String>();
 
     // Standard-Konstruktor (für Spring / JSON nötig)
     public Kunde() {}
@@ -16,7 +21,5 @@ public class Kunde {
 
     public String getName(){return name;}
     public String getKundennummer(){return kundennummer;}
-
+    public ArrayList<String> getGeliehen(){return geliehen;}
 }
-
-

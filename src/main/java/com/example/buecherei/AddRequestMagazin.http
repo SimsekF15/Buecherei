@@ -1,0 +1,42 @@
+POST http://localhost:8080/magazines
+Content-Type: application/json
+
+{
+  "titel": "National Geographic",
+  "ausgabe": "Juli 2025",
+  "code": "mag001"
+}
+
+###
+POST http://localhost:8080/magazines
+Content-Type: application/json
+
+{
+  "titel": "TIME Magazine",
+  "ausgabe": "August 2025",
+  "code": "mag002"
+}
+
+###
+// Magazin löschen
+DELETE http://localhost:8080/magazines/mag002
+
+###
+// Alle oder nach Code suchen
+GET http://localhost:8080/magazines?search=
+
+###
+// RegEx-Suche nach Titel
+GET http://localhost:8080/magazines/search/regex?pattern=
+
+###
+// Ein Exemplar hinzufügen
+POST http://localhost:8080/magazines/mag001/copies
+
+###
+// Ein Exemplar entfernen
+DELETE http://localhost:8080/magazines/mag001/copies
+
+###
+// Bestand abfragen
+GET http://localhost:8080/magazines/mag001/copies

@@ -1,0 +1,42 @@
+POST http://localhost:8080/dvds
+Content-Type: application/json
+
+{
+  "titel": "The Matrix",
+  "regisseur": "Wachowski",
+  "code": "dvd001"
+}
+
+###
+POST http://localhost:8080/dvds
+Content-Type: application/json
+
+{
+  "titel": "Inception",
+  "regisseur": "Christopher Nolan",
+  "code": "abc123"
+}
+
+###
+// DVD löschen
+DELETE http://localhost:8080/dvds/abc123
+
+###
+// Suche (leer oder mit code)
+GET http://localhost:8080/dvds?search=
+
+###
+// RegEx-Suche (Titel ODER Regisseur)
+GET http://localhost:8080/dvds/search/regex?pattern=mat
+
+###
+// Ein Exemplar hinzufügen
+POST http://localhost:8080/dvds/dvd001/copies
+
+###
+// Ein Exemplar entfernen
+DELETE http://localhost:8080/dvds/abc123/copies
+
+###
+// Bestand abfragen
+GET http://localhost:8080/dvds/dvd001/copies

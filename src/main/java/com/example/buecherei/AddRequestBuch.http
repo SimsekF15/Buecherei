@@ -23,16 +23,16 @@ Content-Type: application/json
 DELETE http://localhost:8080/books/ccccccccc
 
 ###
-// such Funktion
+// such Funktion leer oder mit isbn
 GET http://localhost:8080/books?search=
 
 ###
 // RegEx-Suche (Titel ODER Autor)
-GET http://localhost:8080/books/search/regex?pattern=har
+GET http://localhost:8080/books/search/regex?pattern=cccc
 
 ###
 //Ein Exemplar hinzufügen
-POST http://localhost:8080/books/ccccccccc/copies
+POST http://localhost:8080/books/blalbal/copies
 
 ###
 //Ein Exemplar entfernen
@@ -40,5 +40,5 @@ DELETE http://localhost:8080/books/ccccccccc/copies
 
 ###
 // Bestand abfragen
-GET http://localhost:8080/books/blalbal/copies
+GET http://localhost:8080/books/ccccccccc/copies
 
